@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnóstico de Enfermedades de Plantas</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <h1>Diagnóstico de Enfermedades de Plantas</h1>
+
+    <div class="camera-container">
+        <video id="video" autoplay playsinline></video>
+        <canvas id="canvas" style="display:none;"></canvas>
+        <img id="photo" style="display:none;">
+        <button id="capture-btn">Tomar Foto</button>
+        <button id="connect-phone-btn">Conectar al Teléfono</button>
+        <button id="connect-qr-btn">Conectar vía QR</button>
+        <input type="text" id="manual-ip" placeholder="IP:Puerto (ej: 192.168.1.105:4747)" style="margin:5px; padding: 5px;">
+        <button id="manual-connect-btn">Conectar Manualmente</button>
+    </div>
+
+    <div id="qr-modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <span id="qr-modal-close" class="close">&times;</span>
+            <h2>Conectar vía Código QR</h2>
+            <p>Escanea el código QR con la app de DroidCam o un lector QR en tu teléfono. Luego, ingresa la IP y puerto que aparecen en la app DroidCam (ej: 192.168.1.105:4747).</p>
+            <div id="qr-code"></div>
+            <input type="text" id="qr-ip-input" placeholder="Ingresa IP:Puerto del QR (ej: 192.168.1.105:4747)">
+            <button id="qr-connect-btn">Conectar</button>
+        </div>
+    </div>
+
+    <form id="symptoms-form" class="symptoms-form">
+        <h2>Selecciona los síntomas observados:</h2>
+        <label><input type="checkbox" name="symptom" value="yellow_leaves"> Hojas amarillas</label>
+        <label><input type="checkbox" name="symptom" value="white_spots"> Manchas blancas</label>
+        <label><input type="checkbox" name="symptom" value="wilted_leaves"> Hojas marchitas</label>
+        <label><input type="checkbox" name="symptom" value="soft_roots"> Raíces blandas</label>
+        <label><input type="checkbox" name="symptom" value="black_spots"> Manchas negras</label>
+        <label><input type="checkbox" name="symptom" value="curled_leaves"> Hojas enrolladas</label>
+        <label><input type="checkbox" name="symptom" value="weak_stem"> Tallo débil</label>
+        <button type="submit">Diagnosticar</button>
+    </form>
+
+    <div id="result">Toma una foto de la planta.</div>
+    <div id="reset-container"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script type="module" src="/scripts/ui.js"></script>
+</body>
+</html>

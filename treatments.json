@@ -1,0 +1,38 @@
+[
+    {
+        "disease": "Mildiú polvoso",
+        "symptoms": ["white_spots", "yellow_leaves"],
+        "cause": "Hongos como Podosphaera xanthii, favorecido por humedad alta.",
+        "treatment": "Mezcla 1 cucharada de bicarbonato de sodio en 1 litro de agua y rocía las hojas cada 7 días. Mantén las plantas bien ventiladas."
+    },
+    {
+        "disease": "Pudrición de raíz",
+        "symptoms": ["soft_roots", "wilted_leaves", "yellow_leaves"],
+        "cause": "Exceso de riego o suelo mal drenado.",
+        "treatment": "Reduce el riego, mejora el drenaje del suelo con arena o grava, y aplica té de manzanilla al suelo semanalmente."
+    },
+    {
+        "disease": "Manchas foliares",
+        "symptoms": ["black_spots", "yellow_leaves"],
+        "cause": "Infección por hongos o bacterias, a menudo por exceso de humedad.",
+        "treatment": "Retira las hojas afectadas, aplica una infusión de ajo (10 dientes triturados en 1 litro de agua) y evita mojar las hojas al regar."
+    },
+    {
+        "disease": "Deficiencia de nutrientes",
+        "symptoms": ["yellow_leaves", "wilted_leaves"],
+        "cause": "Falta de nitrógeno, potasio u otros nutrientes en el suelo.",
+        "treatment": "Aplica compost orgánico o té de compost al suelo cada dos semanas. Asegúrate de que la planta reciba luz adecuada."
+    },
+    {
+        "disease": "Plaga de áfidos",
+        "symptoms": ["wilted_leaves", "black_spots", "curled_leaves"],
+        "cause": "Insectos como áfidos que succionan la savia de la planta.",
+        "treatment": "Rocía una mezcla de agua con jabón neutro (1 cucharada por litro) en las hojas afectadas. Introduce mariquitas como control natural."
+    },
+    {
+        "disease": "Roya",
+        "symptoms": ["black_spots", "yellow_leaves", "weak_stem"],
+        "cause": "Hongos del género Puccinia, favorecidos por humedad y calor.",
+        "treatment": "Elimina las hojas afectadas y aplica una solución de neem (1 cucharada de aceite de neem por litro de agua) cada 10 días."
+    }
+]
